@@ -9,9 +9,9 @@ import 'swiper/css/effect-fade';
 import './ExploreSlider.css';
 
 // Импортируем изображения
-import DubaiImg from './images/dubai.jpg';
-import TurkeyImg from './images/turkey.jpg';
-import SharmImg from './images/sharm.jpg';
+import DubaiImg from './Images/dubai.jpg';
+import TurkeyImg from './Images/turkey.jpg';
+import SharmImg from './Images/sharm.jpg';
 
 const ExploreSlider = () => {
   const { t } = useTranslation();
