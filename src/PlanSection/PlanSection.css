@@ -1,0 +1,167 @@
+/* Base styles */
+.plan-section {
+  padding: 60px 20px;
+  background: #f8fafc;
+  font-family: 'Arial', sans-serif;
+}
+
+.container {
+  display: flex;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.plan-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.plan-left h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.plan-left p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  color: #64748b;
+}
+
+.plan-left button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.plan-left button:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(59, 130, 246, 0.3);
+}
+
+.plan-right {
+  flex: 1;
+  min-width: 300px;
+}
+
+.accordion-item {
+  background: white;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.accordion-item.active {
+  border: 2px solid #3b82f6;
+}
+
+.accordion-title {
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #1e293b;
+}
+
+.accordion-content {
+  padding: 0 20px;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.accordion-content p {
+  margin: 15px 0;
+  color: #64748b;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.accordion-icon {
+  font-size: 1.2rem;
+  color: #3b82f6;
+}
+
+/* Responsive media queries */
+
+/* 1024px gacha */
+@media (max-width: 1024px) {
+  .container {
+    gap: 30px;
+  }
+}
+
+/* 768px gacha */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  .plan-left, .plan-right {
+    min-width: 100%;
+  }
+}
+
+/* 480px gacha */
+@media (max-width: 480px) {
+  .plan-left h2 {
+    font-size: 1.5rem;
+  }
+  .plan-left p {
+    font-size: 0.9rem;
+  }
+  .plan-left button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+  .accordion-title {
+    font-size: 0.9rem;
+    padding: 12px 15px;
+  }
+  .accordion-content p {
+    font-size: 0.85rem;
+    margin: 10px 0;
+  }
+  .accordion-icon {
+    font-size: 1rem;
+  }
+}
+
+/* 98px gacha ekranlar uchun (mobil mini) */
+@media (max-width: 98px) {
+  .plan-section {
+    padding: 20px 10px;
+  }
+  .plan-left h2 {
+    font-size: 1.2rem;
+  }
+  .plan-left p {
+    font-size: 0.8rem;
+  }
+  .plan-left button {
+    padding: 8px 15px;
+    font-size: 0.75rem;
+  }
+  .accordion-title {
+    font-size: 0.75rem;
+    padding: 8px 10px;
+  }
+  .accordion-content p {
+    font-size: 0.7rem;
+    margin: 5px 0;
+  }
+  .accordion-icon {
+    font-size: 0.8rem;
+  }
+}

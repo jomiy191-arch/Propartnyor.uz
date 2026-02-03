@@ -1,0 +1,95 @@
+.fancy-slider {
+  padding: 60px 20px;
+  background: #f9f9f9;
+  font-family: 'Inter', sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Slide Item */
+.slide-item {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.slide-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.slide-image {
+  width: 100%;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.slide-text {
+  padding: 20px;
+}
+
+.slide-title {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.slide-description {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Desktop Swiper Overrides */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #ff6b6b;
+  width: 40px;
+  height: 40px;
+}
+
+.swiper-pagination-bullet {
+  background: #0835db;
+  opacity: 0.7;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+/* Mobile - stack slides tagma-tag */
+@media (max-width: 768px) {
+  .mobile-slider {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* spacing between slides */
+  }
+
+  .mobile-slide {
+    width: 100%;
+  }
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .slide-title {
+    font-size: 20px;
+  }
+  .slide-description {
+    font-size: 15px;
+  }
+}
+
+/* Extra small mobile */
+@media (max-width: 480px) {
+  .slide-title {
+    font-size: 18px;
+  }
+  .slide-description {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "header": {
+    "home": "Home",
+    "about": "About",
+    "tours": "Tours",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Discover Your Dream Vacation",
+    "description": "Plan your perfect journey with our expert guidance and personalized travel options.",
+    "button": "Learn More",
+    "name": "Your Name",
+    "destination": "Destination",
+    "date": "Travel Date",
+    "book": "Book Now"
+  },
+  "slider": {
+    "title": "Popular Destinations",
+    "destinations": {
+      "istanbul": {
+        "title": "Istanbul, Turkey",
+        "desc": "Explore the cultural hub of Istanbul with its rich history and stunning architecture."
+      },
+      "sharm": {
+        "title": "Sharm El Sheikh, Egypt",
+        "desc": "Enjoy the pristine beaches and coral reefs of Sharm El Sheikh."
+      },
+      "thailand": {
+        "title": "Thailand Adventures",
+        "desc": "Experience the exotic beauty and vibrant culture of Thailand."
+      },
+      "argentina": {
+        "title": "Argentina Highlights",
+        "desc": "Discover the breathtaking landscapes and rich culture of Argentina."
+      },
+      "dubai": {
+        "title": "Dubai Luxury",
+        "desc": "Indulge in luxury experiences and modern wonders in Dubai."
+      },
+      "paris": {
+        "title": "Paris, France",
+        "desc": "Romantic getaways, iconic landmarks, and exquisite cuisine in Paris."
+      }
+    }
+  },
+  "video": {
+    "title": "Watch Our Travel Experience Video"
+  },
+  "exclusiveOffers": {
+    "subtitle": "Exclusive Offers",
+    "sectionTitle": "Unlock Your Dream Vacation",
+    "offers": [
+      {
+        "title": "Essential Explorer",
+        "features": [
+          "Personalized itinerary planning",
+          "Tailored destination recommendations",
+          "Expert travel consultation",
+          "24/7 support",
+          "Flexible pricing options"
+        ],
+        "buttonText": "Get Offer"
+      },
+      {
+        "title": "Premium Voyager",
+        "features": [
+          "Luxury accommodation",
+          "Exclusive experiences",
+          "Private guided tours",
+          "Custom travel packages",
+          "Negotiable pricing"
+        ],
+        "buttonText": "Get Offer"
+      },
+      {
+        "title": "Ultimate Wanderer",
+        "features": [
+          "VIP travel concierge",
+          "Tailored luxury experiences",
+          "Exclusive event access",
+          "Flexible pricing options",
+          "Lifetime travel membership"
+        ],
+        "buttonText": "Get Offer"
+      }
+    ]
+  },
+  "planSection": {
+    "title": "Plan Your Dream Vacation",
+    "description": "Let us handle every detail as you embark on your dream journey. From cultural trips and adventurous expeditions to relaxing beach vacations, we ensure a seamless and unforgettable experience.",
+    "button": "Start Planning",
+    "accordion": [
+      {
+        "title": "Professional Guidance",
+        "content": "Receive recommendations from our travel experts who are passionate about crafting the perfect itinerary for you. From destination suggestions to travel tips, we're here to make your journey extraordinary."
+      },
+      {
+        "title": "Customized Options",
+        "content": "Choose personalized travel options according to your preferences and interests."
+      },
+      {
+        "title": "24/7 Support",
+        "content": "Our team is available around the clock to assist you with any questions or issues during your trip."
+      }
+    ]
+  },
+    "exploreSlider": {
+    "section": {
+      "subtitle": "Explore Our Destinations",
+      "title": {
+        "part1": "Discover ",
+        "dubai": "Dubai",
+        "part2": ", ",
+        "turkey": "Turkey",
+        "part3": " and ",
+        "sharm": "Sharm El-Sheikh"
+      }
+    },
+    "destinations": {
+      "dubai": {
+        "title": "Luxury Experience in Dubai",
+        "subtitle": "Cityscape and Beyond",
+        "description": "Immerse yourself in the luxury of Dubai's skyscrapers, luxurious spas, and desert adventures. Explore a city where tradition intertwines with modernity, offering an amazing blend of culture and luxury.",
+        "features": [
+          "Burj Khalifa - the world's tallest building",
+          "Luxury shopping malls",
+          "Desert adventures",
+          "Modern architecture"
+        ]
+      },
+      "turkey": {
+        "title": "Discover Turkey's Cultural Riches",
+        "subtitle": "Historical Wonders and Breathtaking Landscapes",
+        "description": "Dive into Turkey's captivating history, from ancient ruins to vibrant markets. Enjoy picturesque landscapes, delicious cuisine, and warm hospitality that make Turkey a must-visit destination.",
+        "features": [
+          "Ancient historical monuments",
+          "Picturesque landscapes of Cappadocia",
+          "Delicious national cuisine",
+          "Warm Turkish hospitality"
+        ]
+      },
+      "sharm": {
+        "title": "Relaxation in Sharm El-Sheikh Paradise",
+        "subtitle": "Sun, Sea and Serenity",
+        "description": "Embark on the stunning beaches and coral reefs of Sharm El-Sheikh. Dive into crystal clear waters, relax at luxury resorts and experience absolute serenity in this tropical paradise.",
+        "features": [
+          "Crystal clear waters of the Red Sea",
+          "Best diving spots",
+          "Luxury resorts",
+          "Perfect climate all year round"
+        ]
+      }
+    },
+    "badge": "Popular",
+    "buttons": {
+      "learnMore": "LEARN MORE",
+      "bookNow": "BOOK NOW"
+    },
+    "rating": "4.8/5 based on 2,345 reviews",
+    "price": {
+      "from": "From",
+      "value": "$1,299"
+    },
+    "footer": {
+      "title": "Ready for an Unforgettable Journey?",
+      "description": "Choose your dream destination and start planning today"
+    }
+  },
+  "footer": {
+    "cta": {
+      "title": "Plan Your Journey With Us",
+      "description": "Start your unforgettable adventure today. Our team of experts is ready to create the perfect itinerary just for you.",
+      "button": "Book Now"
+    },
+    "brand": {
+      "description": "Explore the world with Propartmentor JS. Your trusted partner in creating unforgettable journeys. We believe in delivering exceptional wholesale travel experiences that exceed expectations."
+    },
+    "newsletter": {
+      "title": "Subscribe to Newsletter",
+      "placeholder": "Your email",
+      "success": "Thank you for subscribing!"
+    },
+    "links": {
+      "title": "Useful Links",
+      "destinations": "Destinations",
+      "tourPackages": "Tour Packages",
+      "specialOffers": "Special Offers",
+      "customerReviews": "Customer Reviews",
+      "travelBlog": "Travel Blog",
+      "faq": "FAQ"
+    },
+    "contact": {
+      "title": "Contact Information",
+      "description": "Ready for your next adventure? Contact us for personalized assistance and travel inquiries.",
+      "address": "Labazk 76, Tashkent City"
+    },
+    "bottom": {
+      "copyright": "All rights reserved.",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Use",
+      "sitemap": "Sitemap",
+      "stamp": "travel with us"
+    },
+    "floating": {
+      "button": "Quick Booking"
+    }
+  }
+}
+

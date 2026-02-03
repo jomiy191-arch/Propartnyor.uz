@@ -1,0 +1,169 @@
+/* ===== HERO SECTION ===== */
+.hero-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 1s ease-in-out;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 120px 20px 60px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+  align-items: center;
+  color: #fff;
+}
+
+.hero-text-container { color: #fff; }
+
+.hero-title {
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.hero-description {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 520px;
+  opacity: 0.9;
+  margin-bottom: 32px;
+}
+
+.hero-learn-more-btn {
+  padding: 14px 36px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  color: #000;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.hero-learn-more-btn:hover {
+  background: #2563eb;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.hero-booking-form {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.hero-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.hero-form-grid .hero-form-group:nth-child(3),
+.hero-book-btn { grid-column: span 2; }
+
+.hero-form-group { display: flex; flex-direction: column; }
+
+.hero-label { font-size: 14px; color: #fff; margin-bottom: 6px; }
+
+.hero-input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.hero-input::placeholder { color: #777; }
+
+.hero-book-btn {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-book-btn:hover {
+  background: #1e40af;
+  transform: translateY(-2px);
+}
+
+/* ===== RESPONSIVE: 1200px → 992px ===== */
+@media (max-width: 1200px) {
+  .hero-content {
+    gap: 50px;
+    padding-top: 110px;
+  }
+}
+
+/* ===== RESPONSIVE: 992px → 768px (tablet) ===== */
+@media (max-width: 992px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-top: 100px;
+    text-align: center;
+  }
+  .hero-booking-form { margin: 0 auto; max-width: 520px; }
+}
+
+/* ===== RESPONSIVE: 768px → 576px (small tablet / large phone) ===== */
+@media (max-width: 768px) {
+  .hero-title { font-size: 42px; }
+  .hero-description { font-size: 16px; max-width: 100%; }
+  .hero-form-grid { grid-template-columns: 1fr; }
+  .hero-book-btn { grid-column: span 1; }
+}
+
+/* ===== RESPONSIVE: 576px → 360px (mobile) ===== */
+@media (max-width: 576px) {
+  .hero-title { font-size: 32px; }
+  .hero-description { font-size: 14px; }
+  .hero-input { font-size: 13px; padding: 10px; }
+  .hero-book-btn { font-size: 14px; padding: 12px; }
+}
+
+/* ===== RESPONSIVE: 360px → 240px (extra small mobile) ===== */
+@media (max-width: 360px) {
+  .hero-title { font-size: 28px; }
+  .hero-description { font-size: 13px; }
+  .hero-input { font-size: 12px; padding: 8px; }
+  .hero-book-btn { font-size: 13px; padding: 10px; }
+}
+
+/* ===== RESPONSIVE: 240px → 120px (ultra small / very narrow screen) ===== */
+@media (max-width: 120px) {
+  .hero-content { padding-top: 60px; gap: 10px; }
+  .hero-title { font-size: 18px; }
+  .hero-description { font-size: 12px; }
+  .hero-learn-more-btn,
+  .hero-book-btn { font-size: 10px; padding: 6px 12px; }
+  .hero-booking-form { padding: 10px; border-radius: 10px; }
+  .hero-input { font-size: 10px; padding: 6px; }
+}

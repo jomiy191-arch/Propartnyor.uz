@@ -1,0 +1,146 @@
+{
+  "header": {
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "tours": "Turlar",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "Orzu qilgan ta’tilingizni kashf eting",
+    "description": "Mutaxassislarimizning yo‘riqnomasi va shaxsiy sayohat variantlari bilan mukammal sayohatingizni rejalashtiring.",
+    "button": "Batafsil",
+    "name": "Ismingiz",
+    "destination": "Manzil",
+    "date": "Sayohat sanasi",
+    "book": "Bron qilish"
+  },
+  "slider": {
+    "title": "Mashhur yo‘nalishlar",
+    "destinations": {
+      "istanbul": {
+        "title": "Istanbul, Turkiya",
+        "desc": "Boy tarixi va betakror arxitekturasi bilan Istanbulning madaniy markazini kashf eting."
+      },
+      "sharm": {
+        "title": "Sharm El-Sheikh, Misr",
+        "desc": "Sharm El-Sheikhning sof plyajlari va rifi bilan bahramand bo‘ling."
+      },
+      "thailand": {
+        "title": "Tailand sarguzashtlari",
+        "desc": "Tailandning ekzotik go‘zalligi va rang-barang madaniyatini his eting."
+      },
+      "argentina": {
+        "title": "Argentina diqqatga sazovor joylari",
+        "desc": "Argentina manzaralari va boy madaniyatini kashf eting."
+      },
+      "dubai": {
+        "title": "Dubay Luks",
+        "desc": "Dubaydagi zamonaviy mo‘jizalar va hashamatli tajribalarni sinab ko‘ring."
+      },
+      "paris": {
+        "title": "Parij, Fransiya",
+        "desc": "Parijdagi romantik sayohatlar, mashhur diqqatga sazovor joylar va mazali taomlar."
+      }
+    }
+  },
+  "video": {
+    "title": "Sayohat videomizni tomosha qiling"
+  },
+  "exclusiveOffers": {
+    "subtitle": "Eksklyuziv takliflar",
+    "sectionTitle": "Orzu qilgan ta’tilingizni oching",
+    "offers": [
+      {
+        "title": "Essential Explorer",
+        "features": [
+          "Shaxsiy marshrutni rejalashtirish",
+          "Yo‘nalish bo‘yicha moslashtirilgan tavsiyalar",
+          "Sayohat bo‘yicha ekspert maslahatlari",
+          "24/7 qo‘llab-quvvatlash",
+          "Moslashuvchan narx siyosati"
+        ],
+        "buttonText": "Taklif olish"
+      },
+      {
+        "title": "Premium Voyager",
+        "features": [
+          "Hashamatli turar joy",
+          "Eksklyuziv tajribalar",
+          "Shaxsiy qo‘llanma bilan ekskursiyalar",
+          "Moslashtirilgan sayohat paketlari",
+          "Kelishilgan narx"
+        ],
+        "buttonText": "Taklif olish"
+      },
+      {
+        "title": "Ultimate Wanderer",
+        "features": [
+          "VIP sayohat konsyerji",
+          "Shaxsiy hashamatli tajribalar",
+          "Eksklyuziv tadbirlarga kirish",
+          "Moslashuvchan narx siyosati",
+          "Umrbod sayohat a’zoligi"
+        ],
+        "buttonText": "Taklif olish"
+      }
+    ]
+  },
+  "planSection": {
+    "title": "Orzu qilgan ta’tilingizni rejalashtiring",
+    "description": "Orzu qilgan sayohatingizni boshlaganingizda biz har bir tafsilotni o‘ylaymiz. Madaniy sayohatlar, sarguzasht ekspeditsiyalari yoki tinch plyaj dam olishlari bo‘lsin, biz muammosiz va unutilmas tajriba taqdim etamiz.",
+    "button": "Rejalashtirishni boshlash",
+    "accordion": [
+      {
+        "title": "Professional yo‘riqnoma",
+        "content": "Bizning sayohat bo‘yicha mutaxassislarimiz siz uchun mukammal marshrut yaratish uchun tavsiyalar beradi. Yo‘nalish bo‘yicha maslahatlar va sayohat bo‘yicha tavsiyalar bilan sayohatingizni ajoyib qiling."
+      },
+      {
+        "title": "Moslashtirilgan variantlar",
+        "content": "Shaxsiy xohish va qiziqishlaringizga mos sayohat variantlarini tanlang."
+      },
+      {
+        "title": "24/7 qo‘llab-quvvatlash",
+        "content": "Jamoamiz sayohat davomida har qanday savol yoki muammolar bilan sizga kunu-tun yordam beradi."
+      }
+    ]
+  },
+  "exploreSlider": {
+    "sectionSubtitle": "Yo‘nalishlarimizni kashf eting",
+    "ctaButtons": {
+      "learnMore": "BATAFSIL",
+      "bookNow": "HOZIR BRON QILISH"
+    },
+    "popularBadge": "Mashhur",
+    "ratingText": "2,345 ta sharh asosida 4.8/5",
+    "priceLabel": "Dan",
+    "priceValue": "$1,299",
+    "footerCTA": {
+      "title": "Unutilmas sayohatga tayyormisiz?",
+      "description": "Orzu qilgan yo‘nalishingizni tanlang va bugundan rejalashtirishni boshlang",
+      "learnMore": "BATAFSIL",
+      "bookNow": "HOZIR BRON QILISH"
+    }
+  },
+  "footer": {
+    "ctaTitle": "Biz bilan sayohatingizni rejalashtiring",
+    "ctaDescription": "Bugun unutilmas sarguzashtingizni boshlang. Mutaxassislarimiz jamoasi siz uchun mukammal marshrut tayyorlashga tayyor.",
+    "ctaButton": "Bron qilish",
+    "newsletterTitle": "Yangiliklarga obuna bo‘ling",
+    "newsletterPlaceholder": "Emailingiz",
+    "newsletterSuccess": "Obuna bo‘lganingiz uchun rahmat! 🎉",
+    "usefulLinks": [
+      "Yo‘nalishlar",
+      "Sayohat paketlari",
+      "Maxsus takliflar",
+      "Mijoz sharhlari",
+      "Sayohat blogi",
+      "FAQ"
+    ],
+    "contactTitle": "Kontakt ma’lumotlari",
+    "contactDescription": "Keyingi sarguzashtingizga tayyormisiz? Shaxsiy yordam va sayohat bo‘yicha so‘rovlar uchun bog‘laning.",
+    "socialLinks": ["Instagram", "Facebook", "Twitter", "YouTube"],
+    "copyright": "© {{year}} Propartmentor.js. Barcha huquqlar himoyalangan.",
+    "legalLinks": ["Maxfiylik siyosati", "Foydalanish shartlari", "Sayt xaritasi"],
+    "floatingBooking": "Tezkor bron qilish"
+  }
+}
